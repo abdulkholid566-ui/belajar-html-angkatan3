@@ -1,0 +1,67 @@
+body,
+html {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  height: 100%;
+  line-height: 1.6;
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  position: fixed;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  padding-left: auto;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: 0.5s;
+  color: white;
+}
+nav a:hover {
+  color: red;
+}
+nav {
+  padding-right: 50px;
+}
+
+.logo {
+  color: white;
+  padding-left: 20px;
+}
+.bg-1 {
+  background-image: url(https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=2070);
+  object-fit: contain;
+  height: 100px;
+}
+.parallax {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+.img-profile {
+  height: 150px;
+  width: 150px;
+  border-radius: 100%;
+  object-fit: cover;
+}
+.content {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 3px;
+  width: 70%;
+}
+.content h1 {
+  font-size: 3rem;  /* 1 rem = 16px */
+}
